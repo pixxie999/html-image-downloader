@@ -21,15 +21,18 @@ HTML 문서 내의 이미지(`<img src="...">`)를 자동으로 파싱하여 지
 
 ```bash
 pip install -r requirements.txt
+```
 
 ### 2. 프로젝트 클론 (Clone)
 ```bash
 git clone [https://github.com/](https://github.com/)[pixxie999]/[html-image-downloader].git
 cd [html-image-downloader]
+```
 
 ### 3. 프로그램 실행 (Run)
 ```bash
 python html_image_extractor.py
+```
 
 ### 💡 사용 방법 (How to use)
  - 프로그램이 실행되면 [파일 찾기] 버튼을 눌러 파싱할 .html 파일을 선택합니다.

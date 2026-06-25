@@ -25,7 +25,7 @@ pip install -r requirements.txt
 
 ### 2. 프로젝트 클론 (Clone)
 ```bash
-git clone [https://github.com/](https://github.com/)[pixxie999]/[html-image-downloader].git
+git clone [https://github.com/](https://github.com/)[본인 깃허브 아이디]/[레포지토리 이름].git
 cd [html-image-downloader]
 ```
 
